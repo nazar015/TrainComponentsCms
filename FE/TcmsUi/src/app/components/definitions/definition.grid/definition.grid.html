@@ -1,0 +1,28 @@
+<h2>{{ title }}</h2>
+<mat-grid-list cols="4" rowHeight="2:1">
+    @for (rule of rules; track rule.id) {
+    <mat-grid-tile>
+        <mat-card (click)="goToItems(rule.id)" class="example-card" appearance="outlined">
+            <mat-card-header>
+                <mat-card-title> {{ rule.name }}</mat-card-title>
+            </mat-card-header>
+            <mat-card-content>
+                <p>Unique Number: {{ rule.uniqueNumber }}</p>
+                @if (rule.isQuantityAssignable) {
+                   <p>Quantity can be assigned</p>
+                }
+                @else {
+                    <p>Quantity can't be assigned</p>
+                }
+            </mat-card-content>
+            <mat-card-footer>
+                <mat-chip-set aria-label="Definition Details">
+                    <mat-chip>ID: {{ rule.id }}</mat-chip>
+                    <mat-chip>Created On: {{ rule.createdOn }}</mat-chip>
+                    <mat-chip>Updated On: {{ rule.updatedOn }}</mat-chip>
+                </mat-chip-set>
+            </mat-card-footer>
+        </mat-card>
+    </mat-grid-tile>
+    }
+</mat-grid-list>

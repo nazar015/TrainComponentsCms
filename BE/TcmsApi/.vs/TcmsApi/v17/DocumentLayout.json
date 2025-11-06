@@ -1,0 +1,401 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\application\\filters\\componentfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|solutionrelative:application\\filters\\componentfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A11E77-52E8-455C-97AA-E0ED4F3E0D36}|TcmsApi\\TcmsApi.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\tcmsapi\\controllers\\componentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A11E77-52E8-455C-97AA-E0ED4F3E0D36}|TcmsApi\\TcmsApi.csproj|solutionrelative:tcmsapi\\controllers\\componentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\infrastructure\\repositories\\rulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\rulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\infrastructure\\mapping\\domaintodtomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\mapping\\domaintodtomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A11E77-52E8-455C-97AA-E0ED4F3E0D36}|TcmsApi\\TcmsApi.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\tcmsapi\\controllers\\rulescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A11E77-52E8-455C-97AA-E0ED4F3E0D36}|TcmsApi\\TcmsApi.csproj|solutionrelative:tcmsapi\\controllers\\rulescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\infrastructure\\services\\ruleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\ruleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B34F26-89CA-4216-A1BA-285F5D56C6DE}|Domain\\Domain.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\domain\\entities\\component.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B34F26-89CA-4216-A1BA-285F5D56C6DE}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\component.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\application\\dtos\\componentreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|solutionrelative:application\\dtos\\componentreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\application\\dtos\\rulereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|solutionrelative:application\\dtos\\rulereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\infrastructure\\services\\componentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\componentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B34F26-89CA-4216-A1BA-285F5D56C6DE}|Domain\\Domain.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\domain\\entities\\rule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B34F26-89CA-4216-A1BA-285F5D56C6DE}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\rule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\infrastructure\\filterhandlers\\componentfilterhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\filterhandlers\\componentfilterhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\infrastructure\\filterhandlers\\rulefilterhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\filterhandlers\\rulefilterhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\application\\querystring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|solutionrelative:application\\querystring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\application\\filters\\defaultfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|solutionrelative:application\\filters\\defaultfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\infrastructure\\sorters\\rulesorter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\sorters\\rulesorter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\infrastructure\\sorters\\componentsorter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\sorters\\componentsorter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\application\\isorter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|solutionrelative:application\\isorter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\infrastructure\\repositories\\componentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F82115-FAF6-4B20-A5E5-8D98CB33097E}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\componentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A11E77-52E8-455C-97AA-E0ED4F3E0D36}|TcmsApi\\TcmsApi.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\tcmsapi\\middlewares\\exceptionhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A11E77-52E8-455C-97AA-E0ED4F3E0D36}|TcmsApi\\TcmsApi.csproj|solutionrelative:tcmsapi\\middlewares\\exceptionhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\application\\ifilterhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|solutionrelative:application\\ifilterhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\application\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE9CD2D-A71D-40BE-B489-04CBC51961B3}|Application\\Application.csproj|solutionrelative:application\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A11E77-52E8-455C-97AA-E0ED4F3E0D36}|TcmsApi\\TcmsApi.csproj|c:\\users\\roman\\downloads\\\u043D\u0430\u0437\u0430\u0440\\projects\\train component management system\\be\\tcmsapi\\tcmsapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A11E77-52E8-455C-97AA-E0ED4F3E0D36}|TcmsApi\\TcmsApi.csproj|solutionrelative:tcmsapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RuleFilterHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\FilterHandlers\\RuleFilterHandler.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\FilterHandlers\\RuleFilterHandler.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\FilterHandlers\\RuleFilterHandler.cs",
+              "RelativeToolTip": "Infrastructure\\FilterHandlers\\RuleFilterHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T13:00:12.722Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DomainToDtoMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\Mapping\\DomainToDtoMapper.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Mapping\\DomainToDtoMapper.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\Mapping\\DomainToDtoMapper.cs",
+              "RelativeToolTip": "Infrastructure\\Mapping\\DomainToDtoMapper.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAkwE8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:44:46.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RuleService.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\Services\\RuleService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\RuleService.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\Services\\RuleService.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\RuleService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAADwvxoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:44:54.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RulesController.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\TcmsApi\\Controllers\\RulesController.cs",
+              "RelativeDocumentMoniker": "TcmsApi\\Controllers\\RulesController.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\TcmsApi\\Controllers\\RulesController.cs",
+              "RelativeToolTip": "TcmsApi\\Controllers\\RulesController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwBkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:42:43.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Component.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Domain\\Entities\\Component.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Component.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Domain\\Entities\\Component.cs",
+              "RelativeToolTip": "Domain\\Entities\\Component.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAnwBYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T13:37:52.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ComponentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\TcmsApi\\Controllers\\ComponentsController.cs",
+              "RelativeDocumentMoniker": "TcmsApi\\Controllers\\ComponentsController.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\TcmsApi\\Controllers\\ComponentsController.cs",
+              "RelativeToolTip": "TcmsApi\\Controllers\\ComponentsController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwB8AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:39:06.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RuleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\Repositories\\RuleRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\RuleRepository.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\Repositories\\RuleRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\RuleRepository.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAD4vz8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T13:10:23.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ComponentFilter.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\Filters\\ComponentFilter.cs",
+              "RelativeDocumentMoniker": "Application\\Filters\\ComponentFilter.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\Filters\\ComponentFilter.cs",
+              "RelativeToolTip": "Application\\Filters\\ComponentFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T12:49:56.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ComponentReadDto.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\Dtos\\ComponentReadDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\ComponentReadDto.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\Dtos\\ComponentReadDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\ComponentReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:46:26.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RuleReadDto.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\Dtos\\RuleReadDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\RuleReadDto.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\Dtos\\RuleReadDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\RuleReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:46:52.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ComponentService.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\Services\\ComponentService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\ComponentService.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\Services\\ComponentService.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\ComponentService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvxkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:46:00.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ComponentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\Repositories\\ComponentRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\ComponentRepository.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\Repositories\\ComponentRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\ComponentRepository.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAkwEgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T13:00:53.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Rule.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Domain\\Entities\\Rule.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Rule.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Domain\\Entities\\Rule.cs",
+              "RelativeToolTip": "Domain\\Entities\\Rule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T13:33:19.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ComponentSorter.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\Sorters\\ComponentSorter.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Sorters\\ComponentSorter.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\Sorters\\ComponentSorter.cs",
+              "RelativeToolTip": "Infrastructure\\Sorters\\ComponentSorter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T13:04:50.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RuleSorter.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\Sorters\\RuleSorter.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Sorters\\RuleSorter.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\Sorters\\RuleSorter.cs",
+              "RelativeToolTip": "Infrastructure\\Sorters\\RuleSorter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T13:32:46.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ComponentFilterHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\FilterHandlers\\ComponentFilterHandler.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\FilterHandlers\\ComponentFilterHandler.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Infrastructure\\FilterHandlers\\ComponentFilterHandler.cs",
+              "RelativeToolTip": "Infrastructure\\FilterHandlers\\ComponentFilterHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T12:48:35.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ISorter.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\ISorter.cs",
+              "RelativeDocumentMoniker": "Application\\ISorter.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\ISorter.cs",
+              "RelativeToolTip": "Application\\ISorter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:22:37.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DefaultFilter.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\Filters\\DefaultFilter.cs",
+              "RelativeDocumentMoniker": "Application\\Filters\\DefaultFilter.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\Filters\\DefaultFilter.cs",
+              "RelativeToolTip": "Application\\Filters\\DefaultFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:23:39.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "QueryString.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\QueryString.cs",
+              "RelativeDocumentMoniker": "Application\\QueryString.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\QueryString.cs",
+              "RelativeToolTip": "Application\\QueryString.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:27:39.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IFilterHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\IFilterHandler.cs",
+              "RelativeDocumentMoniker": "Application\\IFilterHandler.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\IFilterHandler.cs",
+              "RelativeToolTip": "Application\\IFilterHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T12:49:07.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ExceptionHandlerMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\TcmsApi\\Middlewares\\ExceptionHandlerMiddleware.cs",
+              "RelativeDocumentMoniker": "TcmsApi\\Middlewares\\ExceptionHandlerMiddleware.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\TcmsApi\\Middlewares\\ExceptionHandlerMiddleware.cs",
+              "RelativeToolTip": "TcmsApi\\Middlewares\\ExceptionHandlerMiddleware.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T12:48:17.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\Application\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "Application\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T13:02:53.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\TcmsApi\\Program.cs",
+              "RelativeDocumentMoniker": "TcmsApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Roman\\Downloads\\\u041D\u0430\u0437\u0430\u0440\\Projects\\Train Component Management System\\BE\\TcmsApi\\TcmsApi\\Program.cs",
+              "RelativeToolTip": "TcmsApi\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T12:58:51.582Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

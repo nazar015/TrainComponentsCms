@@ -1,0 +1,20 @@
+mat-card {
+    max-width: 400px;
+    background-color: rgb(53, 53, 53);
+}
+
+mat-card-title {
+    font-family: 'Playfair Display', serif;
+}
+
+mat-card-content, mat-card-footer {
+    font-family: 'Source Sans Pro', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+body {
+    color: rgb(240, 214, 187);
+}

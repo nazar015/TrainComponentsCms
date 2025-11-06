@@ -1,0 +1,26 @@
+<h2> {{ title }}</h2>
+<table matSort>
+  <tr>
+    <th mat-sort-header="id">Id</th>
+    <th mat-sort-header="title">Title</th>
+    @if (isQuantityAssignable) {
+        <th mat-sort-header="quantity">Quantity</th>
+    }
+    <th mat-sort-header="createdOn">Created On</th>
+    <th mat-sort-header="updatedOn">Updated On</th>
+    <th>Comment</th>
+  </tr>
+
+  @for (item of items; track item) {
+    <tr>
+      <td>{{item.id}}</td>
+      <td>{{item.title}}</td>
+      @if (isQuantityAssignable) {
+        <td>{{item.quantity }}</td>
+      }
+      <td>{{item.createdOn }}</td>
+      <td>{{item.updatedOn}}</td>
+      <td>{{item.comment}}</td>
+    </tr>
+  }
+</table>
